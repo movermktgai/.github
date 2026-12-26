@@ -1,40 +1,38 @@
 # Contributing
 
-This is a private, proprietary internal tooling repository. Work through
-reviewed pull requests and validate changes before asking for review.
+Thank you for your interest in contributing to Mover Marketing AI repositories.
+Work through reviewed pull requests and validate your changes before requesting
+review.
 
 ## Working agreement
 
-- Do not commit secrets, API keys, tokens, OAuth credentials, webhook URLs,
-  deploy hooks, `.env` values, or any client-private data.
-- Do not push directly to `main` when this repository requires a pull request.
-  Work from a branch.
-- Keep the public surface small. Internal tools should not grow endpoints,
-  elevated credentials, or destructive commands without a stated reason.
-- Prefer deterministic, event-driven behavior over polling and timing guesses.
-- Document operational commands in the README or `docs/`, not only in code
-  comments.
+- Never commit or include secrets, API keys, tokens, OAuth credentials, webhook
+  URLs, deploy hooks, `.env` values, or private customer data.
+- Work from a topic branch and open a pull request against the default branch.
+- Keep changes scoped, clear, and easy to verify.
+- Document user-facing or operational changes in the repository README or docs.
 
 ## Setup
 
-See the README for install and run instructions.
+Refer to each repository's README for local setup and usage instructions.
 
-## Before you open a pull request
+## Before opening a pull request
 
-Run whatever checks this repository defines (lint, typecheck, tests, or a build).
-If it has none, say so in the pull request rather than implying validation
-happened.
+Run the validation checks defined by the repository (lint, typecheck, tests, or
+build). If a repository does not define automated checks, note how you verified
+the change in the pull request description.
 
 ## Pull request content
 
-Describe what changed, why, and how you verified it. Include exact commands and
-results. Never include credentials, secrets, tokens, or client data.
+Describe what changed, why, and how it was verified, including exact commands
+and results where applicable. Never include credentials, secrets, tokens, or
+client-private information.
 
 ## Commit messages
 
-Use an imperative summary: `fix: bound retry window on webhook poller`, not
-`updates`.
+Use a concise, imperative summary (for example, `fix: handle empty redirect rule`
+instead of `updates`).
 
 ## Review
 
-Internal-tool repositories require a code-owner review before merge.
+Pull requests are reviewed by repository maintainers prior to merge.
